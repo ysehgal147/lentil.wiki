@@ -1,29 +1,20 @@
-Welcome to the lentil wiki!
+## Welcome to the lentil wiki!
 
-Splash Screen
+## SwiftUI was used to Develop UI while CreateML to Train the Image Classifier Program
 
-![logo](https://i.postimg.cc/Hxwp3g8K/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-26-12.png)
+# Logo and Main Screen
 
-The App uses CreateML by Apple to identify different Indian Lentils
-UI was Developed Using Swift UI
+![logo](https://i.postimg.cc/Hxwp3g8K/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-26-12.png)          ![Main Screen](https://i.postimg.cc/nhXpg7Qq/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-50.png)
 
-There are Two Options, Identify by Clicking or List of Lentils
+# List and Camera
 
-![Main Screen](https://i.postimg.cc/nhXpg7Qq/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-50.png)
+![list](https://i.postimg.cc/y6T1Z7H3/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-54.png)          ![camera view](https://i.postimg.cc/3xzYTRgV/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-58.png)
 
-The List View
+# App in Action
 
-![list](https://i.postimg.cc/y6T1Z7H3/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-54.png)
+![Click](https://i.postimg.cc/WpKvrzy3/vlcsnap-2020-05-16-15h45m02s573.png)  ![Result](https://i.postimg.cc/15kyxX0T/vlcsnap-2020-05-16-15h45m12s665.png)
 
-The Camera View
-
-![camera view](https://i.postimg.cc/3xzYTRgV/Simulator-Screen-Shot-i-Phone-11-Pro-2020-05-16-at-15-25-58.png)
-
-App in Action
-
-![Click](https://i.postimg.cc/WpKvrzy3/vlcsnap-2020-05-16-15h45m02s573.png)
-
-![Result](https://i.postimg.cc/15kyxX0T/vlcsnap-2020-05-16-15h45m12s665.png)
+[App in Action GIF](https://i.postimg.cc/wBTNNwtD/Lentil-Trial.gif)
 
 
 
